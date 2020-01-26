@@ -20,3 +20,11 @@ Application of Credit Card Fraud Detection: Based on Bagging Ensemble Classifier
 the author suggest that the lack of credit card transactions data set for researcher is the reason of weak literature on credit card fraud,thr research indicate that Naïve Bayes (NB), Support Vector Machines (SVM), K-Nearest Neighbor algorithms (KNN) are the most common methods of such data model, and it finally suggest the bagging classifier based on decision three, as the best classifier for fraud detection.
 
 one of the top five fraud detection consultants revealed by topcreditcardprocessors.com on August 2013 ,shows that 40% of the total financial fraud is related to credit card and the loss of amount due to credit card fraud worldwide is $5.55 billion. There are various methods used for fraud detection each of them tries to increase the detection rate while keeping false alarm rate at minimum.
+
+**the research point to the below challenges in fraud detection **
+* Non-availability of real data set
+* Unbalanced Data Set 
+* Size of the Data Set
+* Determining the appropriate evaluation parameters 
+* Dynamic behavior of fraudster
+
