@@ -1,18 +1,20 @@
-paper
+# 1- paper
 https://ieeexplore.ieee.org/abstract/document/4358713
 
 As credit card is the most payment method being used for both online and regular purchase, and it is dramatically increases, the researcher suggest a model based on sequence of operations in credit card transaction using a hidden Markov model (HMM).
 
-paper
+# 2-paper
 https://ieeexplore.ieee.org/abstract/document/4280163
 
 According to this this research the credit card fraud has become rampant in recent years. the paper evaluate three classification methods (decision tree, neural networks and logistic regression).
 
+# 3-Paper
 https://www.sciencedirect.com/science/article/pii/S0167923610001326
 The study mentioned that the use of data mining techniques for credit card fraud detection are relatively few,researcher use the support vector machines and random forests as part of his attempt to obtain better detection.
 
-paper:
+# 4- paper:
 https://www.sciencedirect.com/
+
 Application of Credit Card Fraud Detection: Based on Bagging Ensemble Classifier
 
 the author suggest that the lack of credit card transactions data set for researcher is the reason of weak literature on credit card fraud,thr research indicate that Naïve Bayes (NB), Support Vector Machines (SVM), K-Nearest Neighbor algorithms (KNN) are the most common methods of such data model, and it finally suggest the bagging classifier based on decision three, as the best classifier for fraud detection.
