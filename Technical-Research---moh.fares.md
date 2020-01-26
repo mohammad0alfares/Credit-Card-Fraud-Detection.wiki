@@ -11,3 +11,10 @@ According to this this research the credit card fraud has become rampant in rece
 https://www.sciencedirect.com/science/article/pii/S0167923610001326
 The study mentioned that the use of data mining techniques for credit card fraud detection are relatively few,researcher use the support vector machines and random forests as part of his attempt to obtain better detection.
 
+paper:
+https://www.sciencedirect.com/
+Application of Credit Card Fraud Detection: Based on Bagging Ensemble Classifier
+
+the author suggest that the lack of credit card transactions data set for researcher is the reason of weak literature on credit card fraud,thr research indicate that Naïve Bayes (NB), Support Vector Machines (SVM), K-Nearest Neighbor algorithms (KNN) are the most common methods of such data model, and it finally suggest the bagging classifier based on decision three, as the best classifier for fraud detection.
+
+
