@@ -1,3 +1,10 @@
+**What is credit card Fraud ??**
+It can be defined as a case where a person uses someone else’s credit card for personal reasons while the owner and the
+card issuing authorities are unaware of the fact that the card is being used.
+
+
+***
+
 # 1-Research Paper
 https://ieeexplore.ieee.org/abstract/document/4358713
 
