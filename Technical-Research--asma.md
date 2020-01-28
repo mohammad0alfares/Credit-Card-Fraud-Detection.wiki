@@ -1,3 +1,1 @@
-study based on academic studies about the methodology 
-
-OK
+https://www.ijert.org/research/credit-card-fraud-detection-using-machine-learning-and-data-science-IJERTV8IS090031.pdf
