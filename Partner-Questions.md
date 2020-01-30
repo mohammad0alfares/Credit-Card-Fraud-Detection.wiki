@@ -11,7 +11,7 @@
 * Business process identification
 * Product Features
 * Scalability
-* Avialability
+* Availability
 * Fail over management
 * Usability
-* Performance managment
+* Performance management
